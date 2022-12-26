@@ -1,6 +1,6 @@
-| Issue| Requirement|
-| --- | --- |
-| PA-01 | As a user, I want to log in by providing a username and password or OAuth (Google, Facebook). |
+| Issue   | Requirement  |
+| ------- | ------------ |
+| PA-01   | As a user, I want to log in by providing a username and password or OAuth (Google, Facebook). |
 | PA-02 | Child Care Module: As a user, I want to have separate pages for each child. |
 | PA-03 | Child Care Module: As a user, I want to register the child's health history, like development measures, disease symptoms, and health treatments. |
 | PA-04 | Child Care Module: As a user, I want to upload files about medical tests and doctor consultation reports. |
