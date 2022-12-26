@@ -14,4 +14,5 @@
 | PA-12 | Child Development Module: As an admin, I want to manage notification features by adding necessary information. |
 | PA-13 | Child Development Module: As an admin, I want to place offers with weekly plans of educational activities based on age and skills. |
 | PA-14 | (Optional) Marketplace with weekly plans of educational activities. |
+| PA-15 | (Optional) (Optional) As a user, I want to have a dashboard with useful statistics. |
 
