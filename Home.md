@@ -31,7 +31,7 @@ time to achieve that. That is why this mobile app could be a profitable and succ
 * Notification functionality for reminders and micro-learning.
 
 
-## Links
+### Links
 * [Repository](https://github.com/OlgaS40/parent-assist-app)
 * [README.md](https://github.com/OlgaS40/parent-assist-app/blob/development/README.md)
 * [Functional Requirements](https://github.com/OlgaS40/parent-assist-app/wiki/Functional-Requirments)
