@@ -33,7 +33,7 @@ time to achieve that. That is why this mobile app could be a profitable and succ
 
 ## Links
 * [Repository](https://github.com/OlgaS40/parent-assist-app)
-* [README.md](https://github.com/OlgaS40/parent-assist-app)
+* [README.md](https://github.com/OlgaS40/parent-assist-app/blob/development/README.md)
 * [Functional Requirements](https://github.com/OlgaS40/parent-assist-app/wiki/Functional-Requirments)
 * [Non-functional Requirements](https://github.com/OlgaS40/parent-assist-app/wiki/Non-Functional-Requirements)
 * [Backlog](https://github.com/OlgaS40/parent-assist-app/issues)
