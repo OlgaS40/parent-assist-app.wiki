@@ -18,5 +18,11 @@ The following software must be installed and configured properly for the applica
     * Download and install [PostgreSQL v. 15.1](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads).
     * Create a new system variable: "POSTGRES_INSTALLDIR",  value: PostgreSQL installation directory (ex. "D:\Software\PostgreSQL_12").
     * Update the "Path" system variable with the following entry: "%POSTGRES_INSTALLDIR%\bin".
-    * Optional. Use [DBeaver Community Edition](https://dbeaver.io/download/) to access the database.
-
+    * Optional. Use [DBeaver Community Edition](https://dbeaver.io/download/) to create and access database.
+### Run application
+1. Get source code from [Git repository](https://github.com/OlgaS40/parent-assist-app.git).
+2. Clone and open the repository locally: Open command prompt (Windows + R) and enter the command `git clone https://github.com/OlgaS40/parent-assist-app.git` to clone project.
+3. Open project via IntelliJ IDEA.
+4. Build the project: `mvn clean install`.
+5. Run the application: `mvn spring-boot:run`.
+If all steps have been completed successfully, the application can be accessed at http://localhost:8080/.
