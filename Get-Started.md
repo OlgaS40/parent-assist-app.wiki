@@ -1,0 +1,22 @@
+Step-by-step instructions to set up backend application.
+
+### Development Enviroment Setup
+The following software must be installed and configured properly for the application to run:
+1. Use development tool [IntelliJ IDEA](https://www.jetbrains.com/idea/download/#section=windows).
+2. App is developed up on Java 17:
+    * Download and install [JDK 17](https://www.oracle.com/java/technologies/downloads/#jdk17-windows).
+    * Create a new system variable: "JAVA_HOME", value: Java installation directory (ex. "C:\Program Files\Java\<latest version>"). 
+    * Update the "Path" system variable with the following entry: "%JAVA_HOME%\bin".
+    * Open command prompt (Windows + R) and enter the command `java -version` to validate your settings.
+3. App is a Maven project:
+    * Download [Maven](https://maven.apache.org/download.cgi). Only the binaries are required, so look for the link to apache-maven-{version}-bin.zip or apache-maven-{version}-bin.tar.gz.
+    * Unzip it to your local computer.
+    * Create a new system variable: "M2_HOME", value: Maven installation directory (ex. "D:\software\apache-maven-3.8.7").
+    * Update the "Path" system variable with the following entry: "%M2_HOME%\bin".
+    * To test the Maven installation, run `mvn -v` from the command-line
+4. App database is PostgreSQL:
+    * Download and install [PostgreSQL v. 15.1](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads).
+    * Create a new system variable: "POSTGRES_INSTALLDIR",  value: PostgreSQL installation directory (ex. "D:\Software\PostgreSQL_12").
+    * Update the "Path" system variable with the following entry: "%POSTGRES_INSTALLDIR%\bin".
+    * Optional. Use [DBeaver Community Edition](https://dbeaver.io/download/) to access the database.
+
