@@ -5,7 +5,7 @@ The database migration tool **[Liquibase](https://www.liquibase.org/)** is used 
 ![image](https://user-images.githubusercontent.com/83093037/215547437-fb773ecc-1094-4d95-95dd-dbebe716ac0e.png)
 
 2. Navigate to src/main/resources/application.properties and add the following properties to run Liquibase migrations existing in Spring Boot application.properties file:  
-    `spring.datasource.url=jdbc:postgresql://localhost:5432/dbparrentassisst`  
+    `spring.datasource.url=jdbc:postgresql://localhost:5432/dbparrentassist`  
     `spring.datasource.username=parrent_assist`  
     `spring.datasource.password=***`  
 3. Specify the changelog file in the application.properties file as follows:  
