@@ -1,15 +1,25 @@
-The database migration tool **[Liquibase](https://www.liquibase.org/)** is used in the Parrent Assist project.
-### Setting Up Liquibase in Spring Boot
-1. Add the [Liquibase dependency](https://mvnrepository.com/artifact/org.liquibase/liquibase-core) to project's POM file.   
-
-![image](https://user-images.githubusercontent.com/83093037/215547437-fb773ecc-1094-4d95-95dd-dbebe716ac0e.png)
-
-2. Navigate to src/main/resources/application.properties and add the following properties to run Liquibase migrations existing in Spring Boot application.properties file:  
-    `spring.datasource.url=jdbc:postgresql://localhost:5432/dbparrentassist`  
-    `spring.datasource.username=parrent_assist`  
-    `spring.datasource.password=***`  
-3. Specify the changelog file in the application.properties file as follows:  
-    `spring.liquibase.change-log=classpath:db/changelog/changelog.sql`  
-Find more details: [Liquibase documentation](https://docs.liquibase.com/tools-integrations/springboot/using-springboot-with-maven.html)
+The database migration tool **[Flyway](https://flywaydb.org/)** is used in the Parrent Assist project.
+### Setting Up Flyway in Spring Boot
+Follow [these steps](https://medium.com/@tejozarkar/configure-flyway-with-spring-boot-9493aebf336b) to configure Flyway with a Spring Boot application and PostgreSQL:
+1. Add the [Flyway dependency](https://mvnrepository.com/artifact/org.flywaydb/flyway-core/9.12.0) to project's POM file.    
+`<!-- https://mvnrepository.com/artifact/org.flywaydb/flyway-core -->`  
+`<dependency>`  
+      `<groupId>org.flywaydb</groupId>`  
+      `<artifactId>flyway-core</artifactId>`  
+      `<artifactId>flyway-core</artifactId>`  
+      `<version>9.12.0</version>`  
+  `</dependency>`
+2. Add the [Flyway Plugin](https://flywaydb.org/documentation/usage/maven/) in pom.xml.  
+3. Navigate to src/main/resources/application.properties and add the following properties to run Flyway migrations existing in Spring Boot application.properties file:  
+`spring.datasource.url=jdbc:postgresql://localhost:5432/dbparrentassist`  
+`spring.datasource.username=parrent_assist`  
+`spring.datasource.password=***`  
+`spring.flyway.sql-migration-prefix=V`  
+`spring.flyway.repeatable-sql-migration-prefix=R`  
+`spring.flyway.sql-migration-separator=__`  
+`spring.flyway.sql-migration-suffixes=.sql`  
+3. Specify the migration file in the application.properties file as follows:  
+    `spring.flyway.locations=classpath:db/migration`  
+Find more details: [Flyway documentation](https://documentation.red-gate.com/fd/flyway-documentation-138346877.html)
 ### Versionalize DB changes
-I used [Migrating with SQL](https://docs.liquibase.com/workflows/liquibase-community/migrate-with-sql.html) to make changes in the database.
+[SQL-based migrations](https://flywaydb.org/documentation/concepts/migrations.html#sql-based-migrations) is used to make changes in the database.
