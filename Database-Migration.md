@@ -22,4 +22,4 @@ Follow [these steps](https://medium.com/@tejozarkar/configure-flyway-with-spring
     `spring.flyway.locations=classpath:db/migration`  
 Find more details: [Flyway documentation](https://documentation.red-gate.com/fd/flyway-documentation-138346877.html)
 ### Versionalize DB changes
-[SQL-based migrations](https://flywaydb.org/documentation/concepts/migrations.html#sql-based-migrations) is used to make changes in the database.
+[SQL-based migrations](https://flywaydb.org/documentation/concepts/migrations.html#sql-based-migrations) are used to make changes in the database.
