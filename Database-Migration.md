@@ -13,7 +13,7 @@ Follow [these steps](https://medium.com/@tejozarkar/configure-flyway-with-spring
 3. Navigate to src/main/resources/application.properties and add the following properties to run Flyway migrations existing in Spring Boot application.properties file:  
 `spring.datasource.url=jdbc:postgresql://localhost:5432/dbpa`  
 `spring.datasource.username=parrent_assist`  
-`spring.datasource.password=***`  
+`spring.datasource.password=parrentassist`  
 `spring.flyway.sql-migration-prefix=V`  
 `spring.flyway.repeatable-sql-migration-prefix=R`  
 `spring.flyway.sql-migration-separator=__`  
