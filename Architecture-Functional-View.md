@@ -1,1 +1,1 @@
-![](https://drive.google.com/file/d/1bSlyZZkplwnmhkcdn0J1_eQg9WhpWftf/view?usp=share_link)
+![Layered architecture](https://drive.google.com/file/d/1gIk2unQU8Untlf07-P8lSfohlN1fLQWM/view?usp=share_link)
