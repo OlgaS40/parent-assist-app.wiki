@@ -27,7 +27,7 @@ The following software must be installed and configured properly for the applica
 5. Run the application: `mvn spring-boot:run`.
 If all steps have been completed successfully, the application can be accessed at http://localhost:8080/.
 
-### Run backend application
+### Run frontend application
 1. Run **backend** application (according to steps described above).
 2. Run **frontend** application: run `ng serve` in terminal tab in IDEA.
 3. Navigate to http://localhost:4200/ in a web browser.
