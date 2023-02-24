@@ -34,7 +34,11 @@ If all steps have been completed successfully, the application can be accessed a
 4. It will redirect you to "/home" page.
 
 **N.B.** _If you don't have Node.js and Angular CLI installed on your system, you should:_
-1. Open cmd and navigate to the root directory of app.
-2. Run `npm install` to install the project dependencies.
-3. Once the installation is complete, you can run frontend app.
-
+1. Install Node.js:
+    * Go to the Node.js website: https://nodejs.org/
+    * Download the appropriate installer for your operating system.
+    * Run the installer and follow the instructions.
+2. Install Angular CLI:
+    * Open a terminal/cmd window.
+    * Run `npm install -g @angular/cli`. This command will install the latest version of Angular CLI globally on your system.
+Once you have installed Node.js and Angular CLI, you can run frontend app.
