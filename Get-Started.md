@@ -19,10 +19,22 @@ The following software must be installed and configured properly for the applica
     * Create a new system variable: "POSTGRES_INSTALLDIR",  value: PostgreSQL installation directory (ex. "D:\Software\PostgreSQL_12").
     * Update the "Path" system variable with the following entry: "%POSTGRES_INSTALLDIR%\bin".
     * Optional. Use [DBeaver Community Edition](https://dbeaver.io/download/) to create and access database.
-### Run application
+### Run backend application
 1. Get source code from [Git repository](https://github.com/OlgaS40/parent-assist-app.git).
 2. Clone and open the repository locally: Open command prompt (Windows + R) and enter the command `git clone https://github.com/OlgaS40/parent-assist-app.git` to clone project.
 3. Open project via IntelliJ IDEA.
 4. Build the project: `mvn clean install`.
 5. Run the application: `mvn spring-boot:run`.
 If all steps have been completed successfully, the application can be accessed at http://localhost:8080/.
+
+### Run backend application
+1. Run **backend** application (according to steps described above).
+2. Run **frontend** application: run `ng serve` in terminal tab in IDEA.
+3. Navigate to http://localhost:4200/ in a web browser.
+4. It will redirect you to "/home" page.
+
+**N.B.** _If you don't have Node.js and Angular CLI installed on your system, you should:_
+1. Open cmd and navigate to the root directory of app.
+2. Run `npm install` to install the project dependencies.
+3. Once the installation is complete, you can run frontend app.
+
