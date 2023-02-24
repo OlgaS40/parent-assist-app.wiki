@@ -38,7 +38,7 @@ If all steps have been completed successfully, the application can be accessed a
     * Go to the Node.js website: https://nodejs.org/
     * Download the appropriate installer for your operating system.
     * Run the installer and follow the instructions.
-2. Install Angular CLI:
+2. Install [Angular CLI](https://angular.io/cli):
     * Open a terminal/cmd window.
     * Run `npm install -g @angular/cli`. This command will install the latest version of Angular CLI globally on your system.
 Once you have installed Node.js and Angular CLI, you can run frontend app.
