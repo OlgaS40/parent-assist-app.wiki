@@ -4,7 +4,7 @@ User will signup/login using 3 methods:
 2. via Google.
 3. via Facebook.
 
-User Registration and Login by providing a username and password ([Generating JWT](https://www.javainuse.com/spring/boot-jwt)):
+User Registration and Login by providing a username and password ([Generating JWT](https://www.bezkoder.com/spring-boot-jwt-mysql-spring-security-architecture/)):
 ![image](https://user-images.githubusercontent.com/83093037/216374115-a78259f5-b8c0-487a-8b30-735052f6081f.png)
 
 User Registration and Login via Google or Facebook([OAuth2](https://www.javainuse.com/spring/spring-boot-oauth-access-token)):
