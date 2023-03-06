@@ -30,6 +30,25 @@ time to achieve that. That is why this mobile app could be a profitable and succ
 * Views for modules and sub-modules, with specific functionalities.
 * Notification functionality for reminders and micro-learning.
 
+### Current Progress
+Done
+* Orientation 
+* Documentation
+* Design / UX / UI
+* Backend
+* Efficient Communication
+* Frontend
+
+In Progress
+* QA / Unit Testing
+
+Future
+* Soft Skills
+* Mobile
+* Project Management / Agile
+* DevOps
+* IoT
+* Public Speaking
 
 ### Links
 * [Repository](https://github.com/OlgaS40/parent-assist-app)
