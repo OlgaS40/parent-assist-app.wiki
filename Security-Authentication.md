@@ -10,7 +10,6 @@ User Registration and Login by providing a username and password ([Generating JW
 User Registration and Login via Google or Facebook([OAuth2](https://www.javainuse.com/spring/spring-boot-oauth-access-token)):
 ![image](https://user-images.githubusercontent.com/83093037/216377692-eaace6fc-e09d-4207-bda4-87ed2614f890.png)
 
-### Spring Security
 Parent assist app will protected by [Spring Security](https://spring.io/guides/gs/securing-web/).
 Access to specific endpoints will be restricted based on the user's role.
 
