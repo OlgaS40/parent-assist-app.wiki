@@ -1,25 +1,38 @@
-## Scenarios
-**Scenario 1. Registration: User enters valid data.** 
-1. _Open the signup page:_ User navigates to the signup page of the application.
-1. _Fill in the signup form with valid data:_ User fills in the signup form with username, email address, password, confirm password.
-1. _Submit the form:_ User submits the form by clicking on the "Signup" button.
-1. _Registration and activation information:_ The application confirms the successful registration by displaying a message and informing the user to check email for an activation link.
-1. _Verify the email address:_ The application sends an email to the user's email address with a confirmation link.
-1. _Click on the confirmation link:_ User clicks on the confirmation link to activate his account.
-1. _Verify successful activation:_ The application confirms the successful activation of the user's account by displaying a message on the screen and provide Login button.
-1.  _Login button:_ User clicks on the Login button and navigates to the login page.
+## Manual Test Cases
+
+**Scenario 1. Registration: User enters valid data.** <br>
+
+**Precondition**: The system is up and running, and the registration functionality is available and accessible to the user.
+|Nr.|Steps| Actions | Test data | Expected result | 
+|--|------|---------|-----------|-----------------|
+|1.| Open the signup page| User navigates to the http://localhost:4200/ and clicks on the Signup button| - | Signup page is open|
+|2.| Fill in the signup form with valid data | User fills in the signup form with username, email address, password, confirm password| username = test; <br>  email address = test@gmail.com;<br>  password = test | Valid data has been entered into the form.|
+|3.| Submit the form | User submits the form by clicking on the "Signup" button. | - | The system is currently processing data, and no error messages are displayed.|
+|4.| Registration and activation information | The message following is displayed: <br> Successful signup; <br> Check email for an activation link. | - | The application confirms the successful registration. |
+|5.| Verify the email address | The application sends an email to the user's email address with a confirmation link.| - | Email contains a message with a confirmation link.| 
+|6.| Click on the confirmation link | User clicks on the confirmation link to activate his account | - | The link is active. <br> When the user clicks on the link, he is redirected to the app page. |
+|7.| Verify successful activation | The application confirms the successful activation of the user's account by displaying a message on the screen.| - | The successful activation page is displayed. |
+|8.| Login button | User clicks on the Login button and navigates to the login page. | - | The Login page is open."
 
 **Scenario 2. Registration: User enters invalid confirm password.**
-1.  _Open the registration page:_ User navigates to the registration page of the application.
-1.  _Fill in the registration form:_ User fills in the registration form with invalid data: confirm password input is different from password input.
-1.  _Submit the form:_ User submits the form by clicking on the "Signup" button.
-1.  _Error pop-up message appears:_ The application detects invalid password and clears inputs from password and confirm password fields. A pop-up window appears with an error message about the incorrect field and instructions on how to correct it.
+
+**Precondition**: The system is up and running, and the registration functionality is available and accessible to the user.
+|Nr.|Steps| Actions | Test data | Expected result | 
+|--|------|---------|-----------|-----------------|
+|1.| Open the signup page| User navigates to the http://localhost:4200/ and clicks on the Signup button| - | Signup page is open|
+|2.| Fill in the registration form | User fills in confirm password input different value from password input| username = test; <br>  email address = test@gmail.com;<br>  password = test<br> confirm password = Test | Invalid data has been entered into the form.|
+|3.| Submit the form | User submits the form by clicking on the "Signup" button | -| System submits the form.|
+|4.| Error pop-up message The application detects invalid password and clears inputs from password and confirm password fields. <br>A pop-up window appears with an error message about the incorrect field and instructions on how to correct it.| - | Error pop-up message appears. |
 
 **Scenario 3. Registration: User enters existing email address.**
-1. _Open the registration page:_ User navigates to the registration page of the application.
-1. _Fill in the registration form:_ User fills in the registration form username, email address that is already registered within the app, password, confirm password.
-1. _Submit the form:_ User submits the form by clicking on the "Signup" button.
-1. _Error pop-up message appears:_ The application detects that the email address has already been registered and displays an error message in a pop-up window.
+
+**Precondition**: The system is up and running, and the registration functionality is available and accessible to the user.
+|Nr.|Steps| Actions | Test data | Expected result | 
+|--|------|---------|-----------|-----------------|
+|1.| Open the signup page| User navigates to the http://localhost:4200/ and clicks on the Signup button| - | Signup page is open|
+|2.| Fill in the registration form | User fills in the registration form username, email address that is already registered within the app, password, confirm password.| username = test1; <br>  email address = test@gmail.com;<br>  password = test1<br> confirm password = test1 | Invalid data has been entered into the form.|
+|3.| Submit the form | User submits the form by clicking on the "Signup" button. | - | System submits the form. |
+|4.| Error pop-up message | The application detects that the email address has already been registered and displays an error message in a pop-up window.| -| Error pop-up message appears.|
 
 **Scenario 4. Registration: User register via Facebook.**
 1. _Open the registration page:_ User navigates to the registration page of the application.
