@@ -35,21 +35,25 @@
 |4.| Error pop-up message | The application detects that the email address has already been registered and displays an error message in a pop-up window.| -| Error pop-up message appears.|
 
 **Scenario 4. Registration: User register via Facebook.**
-1. _Open the registration page:_ User navigates to the registration page of the application.
-1. _Click on Facebook registration button:_ User clicks on the "Register with Facebook" button.
-1. _Facebook login page appears:_ The application redirects the user to the Facebook login page.
-1. _Enter Facebook login credentials:_ User enters his Facebook login credentials (email address/phone number and password) and clicks on the "Login" button.
-1. _Authorize application access:_ Facebook displays a prompt requesting the user's permission to share his basic profile information with the application. User clicks on the "Allow" button.
-1. _Redirected back to application:_ The application redirects the user back to its registration page and automatically populates the registration form with the user's name and email address retrieved from Facebook and submits the form.
-1. _Verify successful registration:_ The application confirms the successful registration by displaying a message on the screen and provide Login button.
-1. _Login button:_ User clicks on the Login button and navigates to the login page.
+
+**Precondition**: The system is up and running, and the registration functionality is available and accessible to the user.
+|Nr.|Steps| Actions | Test data | Expected result | 
+|--|------|---------|-----------|-----------------|
+|1.| Open the signup page| User navigates to the http://localhost:4200/ and clicks on the Signup button| - | Signup page is open|
+|2.| Facebook registration button| User clicks on the "Register with Facebook" button| - | The application redirects the user to the Facebook login page.|
+|3.| Enter Facebook login credentials | User enters his Facebook login credentials (email address/phone number and password) and clicks on the "Login" button. | username = test; <br> password = test. | User is logged in. |
+|4.| Authorize application access | Facebook displays a prompt requesting the user's permission to share his basic profile information with the application.<br> User clicks on the "Allow" button. | - | Redirected back to application.|
+|5.| Verify successful registration | The application confirms the successful registration by displaying a message on the screen. | -| The successful registration page is displayed.|
+|6.| Login button | User clicks on the Login button and navigates to the login page. | - | User is redirected to Login page.|
 
 **Scenario 5. Registration: User register via Google.**
-1. _Open the registration page:_ User navigates to the registration page of the application.
-1. _Click on Google registration button:_ User clicks on the "Register with Google" button.
-1. _Google login page appears:_ The application redirects the user to the Google login page.
-1. _Enter Google login credentials:_ User enters the Google login credentials (email address/phone number and password) and clicks on the "Next" button.
-1. _Authorize application access:_ Google displays a prompt requesting the user's permission to share his basic profile information with the application. User clicks on the "Allow" button.
-1. _Redirected back to application:_ The application redirects the user back to its registration page and automatically populates the registration form with the user's name and email address retrieved from Google submits the form.
-1. _Verify successful registration:_ The application confirms the successful registration by displaying a message on the screen and provide Login button.
-1. _Login button:_ User clicks on the Login button and navigates to the login page.
+
+**Precondition**: The system is up and running, and the registration functionality is available and accessible to the user.
+|Nr.|Steps| Actions | Test data | Expected result | 
+|--|------|---------|-----------|-----------------|
+|1.| Open the signup page| User navigates to the http://localhost:4200/ and clicks on the Signup button| - | Signup page is open|
+|2.| Google registration button | User clicks on the "Register with Google" button| - | The application redirects the user to the _Google login page.|
+|3.| Enter Google login credentials | User enters the Google login credentials (email address/phone number and password) and clicks on the "Next" button. | email = test@gmail.com; <br> password = test. | User is logged in. |
+|4.| Authorize application access | Google displays a prompt requesting the user's permission to share his basic profile information with the application.<br> User clicks on the "Allow" button. | - | Redirected back to application.|
+|5.| Verify successful registration | The application confirms the successful registration by displaying a message on the screen. | -| The successful registration page is displayed.|
+|6.| Login button | User clicks on the Login button and navigates to the login page. | - | User is redirected to Login page.|
