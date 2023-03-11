@@ -1,4 +1,11 @@
-## Manual Test Cases
+## Scenarios
+1. Registration: User enters valid data.
+2. Registration: User enters invalid confirm password.
+3. Registration: User enters existing email address.
+4. Registration: User register via Facebook.
+5. Registration: User register via Google.
+
+## Test Plan
 
 **Scenario 1. Registration: User enters valid data.** <br>
 
