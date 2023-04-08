@@ -38,13 +38,13 @@ Done
 * Backend
 * Efficient Communication
 * Frontend
+* QA / Unit Testing
+* Soft Skills
 
 In Progress
-* QA / Unit Testing
+* Mobile
 
 Future
-* Soft Skills
-* Mobile
 * Project Management / Agile
 * DevOps
 * IoT
