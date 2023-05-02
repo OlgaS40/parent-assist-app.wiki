@@ -16,7 +16,7 @@
 * **Payment:** subscription payment.
 # Authentication
 In token-based authentication, OkHttp interceptor is used to handle network requests, and Retrofit - to simplify the process of making HTTP requests.  
-**[AuthInterceptor.kt](https://github.com/OlgaS40/parent-assist-app/blob/pa-23-log-in-mobile-app/mobile/app/src/main/java/com/parentapp/mobile/api/AuthInterceptor.kt)** - adds the Authorization header with the Bearer token to all requests.  
+**[AuthInterceptor.kt](https://github.com/OlgaS40/parent-assist-app/blob/pa-23-log-in-mobile-app/mobile/app/src/main/java/com/parentapp/mobile/api/AuthInterceptor.kt)** - adds the Authorization header with the Bearer token to all requests.   
 **[TokenManager.kt](https://github.com/OlgaS40/parent-assist-app/blob/pa-23-log-in-mobile-app/mobile/app/src/main/java/com/parentapp/mobile/utils/TokenManager.kt)**- is responsible for securely storing authentication token on an Android device utilizing the Android Keystore system.
 
 # Network Operations
@@ -25,4 +25,6 @@ The Android app sends HTTP request to the server using **OkHttp** and **Retrofit
 Interface [AuthAPI.kt](https://github.com/OlgaS40/parent-assist-app/blob/pa-23-log-in-mobile-app/mobile/app/src/main/java/com/parentapp/mobile/api/AuthAPI.kt) implementes endpoints:
 * `/api/auth/signin`  
 * `/api/auth/signup`  
-* `/api/auth/signout`
+* `/api/auth/signout`  
+
+**[NetworkModule.kt](https://github.com/OlgaS40/parent-assist-app/blob/pa-23-log-in-mobile-app/mobile/app/src/main/java/com/parentapp/mobile/di/NetworkModule.kt)** is responsible to build Retrofit instances for making network requests, to intercept and add authentication headers to requests, and to create an implementation of the AuthAPI interface.  
