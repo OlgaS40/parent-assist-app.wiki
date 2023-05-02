@@ -32,4 +32,4 @@ Interface [AuthAPI.kt](https://github.com/OlgaS40/parent-assist-app/blob/pa-23-l
 # Caching
  The mobile app is caching following data:
 * [Authentication token](https://github.com/OlgaS40/parent-assist-app/blob/pa-23-log-in-mobile-app/mobile/app/src/main/java/com/parentapp/mobile/utils/TokenManager.kt) - EncryptedSharedPreferences class is used to securely store and retrieve the token.
-* Images - caching mechanisms SharedPreferences is used for storing previously downloaded images locally on the device.
+* Images - caching mechanisms SharedPreferences is used for storing previously downloaded images (PNG format) locally on the device.
