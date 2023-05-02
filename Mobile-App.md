@@ -16,5 +16,5 @@
 * **Payment:** subscription payment.
 # Authentication
 In token-based authentication, OkHttp interceptor is used to handle network requests, and Retrofit - to simplify the process of making HTTP requests.  
-**AuthInterceptor.kt** - adds the Authorization header with the Bearer token to all requests.  
-**TokenManager.kt**- is responsible for securely storing authentication token on an Android device utilizing the Android Keystore system.
+**[AuthInterceptor.kt](https://github.com/OlgaS40/parent-assist-app/blob/pa-23-log-in-mobile-app/mobile/app/src/main/java/com/parentapp/mobile/api/AuthInterceptor.kt)** - adds the Authorization header with the Bearer token to all requests.  
+**[TokenManager.kt](https://github.com/OlgaS40/parent-assist-app/blob/pa-23-log-in-mobile-app/mobile/app/src/main/java/com/parentapp/mobile/utils/TokenManager.kt)**- is responsible for securely storing authentication token on an Android device utilizing the Android Keystore system.
