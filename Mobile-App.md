@@ -1,4 +1,11 @@
-Functionalities and features:
+# Tech Stack
+* Android - OS.
+* Kotlin - Programming language.
+* Jetpack Compose - toolkit for building native UI.
+* Hilt - DI Framework
+* Retrofit/OkHttp3 - Network communication
+
+# Functionalities and features
 * **Login:** via username and password / Google / Facebook.
 * **Profile:** create parent and child profile.
 * **Today:**  activities plan for today.
@@ -7,3 +14,7 @@ Functionalities and features:
 * **Milestones:** child milestones dependending on age.
 * **Share with relatives:** share profile with others to keep them up to date on child's activities.
 * **Payment:** subscription payment.
+# Authentication
+In token-based authentication, OkHttp interceptor is used to handle network requests, and Retrofit - to simplify the process of making HTTP requests.  
+**AuthInterceptor.kt** - adds the Authorization header with the Bearer token to all requests.  
+**TokenManager.kt**- is responsible for securely storing authentication token on an Android device utilizing the Android Keystore system.
