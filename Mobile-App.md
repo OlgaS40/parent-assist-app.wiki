@@ -28,3 +28,8 @@ Interface [AuthAPI.kt](https://github.com/OlgaS40/parent-assist-app/blob/pa-23-l
 * `/api/auth/signout`  
 
 **[NetworkModule.kt](https://github.com/OlgaS40/parent-assist-app/blob/pa-23-log-in-mobile-app/mobile/app/src/main/java/com/parentapp/mobile/di/NetworkModule.kt)** is responsible to build Retrofit instances for making network requests, to intercept and add authentication headers to requests, and to create an implementation of the AuthAPI interface.  
+
+# Caching
+ The mobile app is caching following data:
+* [Authentication token](https://github.com/OlgaS40/parent-assist-app/blob/pa-23-log-in-mobile-app/mobile/app/src/main/java/com/parentapp/mobile/utils/TokenManager.kt) - EncryptedSharedPreferences class is used to securely store and retrieve the token.
+* Images - caching mechanisms SharedPreferences is used for storing previously downloaded images locally on the device.
