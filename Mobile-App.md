@@ -46,11 +46,11 @@ Mobile app responds to the change of wi-fi/mobile networks:
 * Images - caching mechanisms SharedPreferences is used for storing previously downloaded images (PNG format) locally on the device.
 
 # Tech/Help support
-The app has an activity which allows the users to submit a bug/question or call:   
+The app has [PopupMenu.kt](https://github.com/OlgaS40/parent-assist-app/blob/pa-23-log-in-mobile-app/mobile/app/src/main/java/com/parentapp/mobile/ui/main/PopupMenu.kt) which allows the users to submit a bug/question or call:   
 ![image](https://user-images.githubusercontent.com/83093037/236258182-97045fab-c083-4503-b56d-8fa2faff28a5.png)
-* Form which allows to send an email to you about a bug/question;  
+* [ContactUsScreen.kt](https://github.com/OlgaS40/parent-assist-app/blob/pa-23-log-in-mobile-app/mobile/app/src/main/java/com/parentapp/mobile/ui/main/ContactUsScreen.kt) - provide form to send an email about a bug/question;  
 ![image](https://user-images.githubusercontent.com/83093037/236257806-f257bda8-2627-4faf-99ce-d3854607e1d9.png)
-* Contact number which may be called via call intent from android;   
+* [PopupMenu.kt](https://github.com/OlgaS40/parent-assist-app/blob/pa-23-log-in-mobile-app/mobile/app/src/main/java/com/parentapp/mobile/ui/main/PopupMenu.kt) callIntent - provide contact number which may be called via call intent from android;   
 ![image](https://user-images.githubusercontent.com/83093037/236257984-1ded2e46-9a15-415d-8570-997d8cee0a36.png)
 
  
