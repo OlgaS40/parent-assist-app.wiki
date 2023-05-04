@@ -29,6 +29,17 @@ Interface [AuthAPI.kt](https://github.com/OlgaS40/parent-assist-app/blob/pa-23-l
 
 **[NetworkModule.kt](https://github.com/OlgaS40/parent-assist-app/blob/pa-23-log-in-mobile-app/mobile/app/src/main/java/com/parentapp/mobile/di/NetworkModule.kt)** is responsible to build Retrofit instances for making network requests, to intercept and add authentication headers to requests, and to create an implementation of the AuthAPI interface.  
 
+# Network connectivity check
+Mobile app responds to the change of wi-fi/mobile networks:
+* If wi-fi/mobile network goes off a pop-up appears which makes the app unusable;  
+* The pop-up has 2 buttons retry/exit;  
+![image](https://user-images.githubusercontent.com/83093037/236154954-069bee8d-373d-4e98-8483-4598548db7a6.png)  
+* The pop-up disappears by itself as soon as the internet connection appears;  
+![image](https://user-images.githubusercontent.com/83093037/236158358-90b79667-aa1d-4dc8-b31b-339945cd30e6.png)
+
+[NetworkMonitor.kt](https://github.com/OlgaS40/parent-assist-app/blob/pa-23-log-in-mobile-app/mobile/app/src/main/java/com/parentapp/mobile/network/NetworkMonitor.kt) is responsible to monitor the network connection status.  
+[MainActivity.kt](https://github.com/OlgaS40/parent-assist-app/blob/pa-23-log-in-mobile-app/mobile/app/src/main/java/com/parentapp/mobile/MainActivity.kt) is responsible for pop-up appearance/disappearance in relation to network status.    
+
 # Caching
  The mobile app is caching following data:
 * [Authentication token](https://github.com/OlgaS40/parent-assist-app/blob/pa-23-log-in-mobile-app/mobile/app/src/main/java/com/parentapp/mobile/utils/TokenManager.kt) - EncryptedSharedPreferences class is used to securely store and retrieve the token.
