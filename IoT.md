@@ -17,4 +17,4 @@ Modify following params according to the scheme:  WiFi ssid, password, url and p
 
 # Demo
 
-[Demo project (WokWi.com)](https://wokwi.com/projects/366306307814880257)
+[Demo project (WokWi.com)](https://wokwi.com/projects/366336205036057601)
